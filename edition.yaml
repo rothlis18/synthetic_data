@@ -1,0 +1,6 @@
+edition: "29.12.26"
+run_date: "2026-12-29"
+counts: { total: 168, pass: 161, fail: 5, error: 2 }
+mean_score: 85.84
+top_generator: "huihui_ai/qwen3-abliterated:8b"
+casino_repo: "https://github.com"
